@@ -1,11 +1,5 @@
 ### Goals
-The goal of this project is provide a remote monitoring system for low-cost emergency ventilators that is:
-* Low cost
-* Lightweight
-* Quick to deploy
-* Quickly Scalable
-* Easy to update
-* Interoperable with as many ventilators as possible
+The goal of this project is provide a remote monitoring system for low-cost emergency ventilators that is: Low cost, Lightweight, Quick to deploy, Quickly Scalable, Easy to update, Interoperable with as many ventilators as possible.
 
 ### Timeline
 | Target Date | Milestone |
