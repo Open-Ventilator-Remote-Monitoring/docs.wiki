@@ -1,4 +1,5 @@
-The Open Ventilator Remote Monitoring Project provides a system that is:
+### Goals
+The goal of this project is provide a remote monitoring system for low-cost emergency ventilators that is:
 
 - Low cost
 - Lightweight
