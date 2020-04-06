@@ -11,7 +11,7 @@ X-Api-Key: abcdef...
 ``` 
 
 ### Content Type
-If not otherwise states, the Rapberry Pi's API expects request bodies and issues response bodies as:  
+Unless otherwise stated, the Rapberry Pi's API expects request bodies and issues response bodies as:  
 ```Content-Type: application-json```
 
 ### Cross-origin Requests
