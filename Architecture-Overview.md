@@ -1,0 +1,14 @@
+### Stack Layers
+* Cloud Server - Ruby on Rails
+* Web Application (User Interface) - React / Javascript / Jquery
+* Interface Between Ventilator & Web Application - Raspberry Pi / Flask / Python
+* Ventilator control system - Assumed to be arduino but could also be Programmable Logic Controller (PLC). Capability to interface with other systems via USB Serial, SPI, I2C, UART
+
+### Data Transfer Protcols
+|Parties | Data Type |
+| ------ | ------ |
+| Cloud <-> Web Application | HTTP |
+| Web Application <-> Raspberry Pi | HTTP |
+| Raspberry Pi <-> Arduino | Serial |
+
+![](https://docs.google.com/drawings/d/e/2PACX-1vSXvw0ErpGFBsKOZSkZQ8YRrTOmLgkKpX_AU-EcN_fl161Hc9JzWbpKGDImnNINgBIpgF3xGhZXLFLT/pub?w=960&h=720)
