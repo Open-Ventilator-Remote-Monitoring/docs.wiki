@@ -41,4 +41,5 @@ Content-Type: application/json
   ]
 }
 ```
-
+### Secure Socket Layer (SSL)
+TODO: Implement security certificates on the Raspberry Pi's
