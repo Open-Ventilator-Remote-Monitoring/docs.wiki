@@ -6,7 +6,7 @@ Note: these requirements are subject to approval and may change. This list shoul
 | ----------- | ----------- | ----------- |
 | Tidal Volume | mL / breath | integer |
 | Respiratory Rate | breaths / min | integer |
-| Peak Inspiratory Pressure | m H20 | integer |
+| Peak Inspiratory Pressure | cm H20 | integer |
 | I/E Ratio | Ratio (1:X) | float (decimal) |
 | PEEP | cm H20 | integer |
 | Alarm: Failure to deliver pressurized air/oxygen | true/false | boolean |
