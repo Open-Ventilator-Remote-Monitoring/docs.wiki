@@ -1,5 +1,3 @@
-
-### Architecture
 - Cloud Server - Ruby on Rails
 - Web Application (User Interface) - React / Javascript / Jquery
 - Interface Between Ventilator & Web Application - Raspberry Pi / Flask / Python
