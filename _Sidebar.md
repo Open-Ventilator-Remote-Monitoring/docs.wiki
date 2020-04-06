@@ -4,7 +4,7 @@
 * [Ventilator Integration](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Integration)
 
 #### Rails / Javascript Team
-* Database Architecture
+* [Database Architecture](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Database-Architecture)
 
 #### Raspberry Pi Team
 * [REST API: Raspberry PI](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/REST-API:--Raspberry-Pi)
