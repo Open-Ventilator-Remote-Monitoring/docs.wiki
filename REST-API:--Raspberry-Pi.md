@@ -20,5 +20,20 @@ The flask server on the raspberry pi is configured to allow CORS requests from t
 ### Ventilator Status
 ```GET /api/ventilator```
 
-
+Response:
+```
+HTTP/1.1 200 OK
+Content-Type: application/json
+{
+  "ventilator": [
+    {
+      "ieRatio": "1:1", 
+      "peakInspiratoryPressure": "79", 
+      "peep": "8", 
+      "respiratoryRate": "16", 
+      "tidalVolume": "635"
+    }
+  ]
+}
+```
 
