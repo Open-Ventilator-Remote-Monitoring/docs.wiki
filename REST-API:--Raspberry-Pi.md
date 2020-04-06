@@ -18,7 +18,12 @@ Unless otherwise stated, the Rapberry Pi's API expects request bodies and issues
 The flask server on the raspberry pi is configured to allow CORS requests from the main javascript application
 
 ### Ventilator Status
-```GET /api/ventilator```
+API Call:
+```
+GET /api/ventilator HTTP/1.1
+Host: ventilator-1.local
+X-Api-Key: abcdef...
+``` 
 
 Response:
 ```
