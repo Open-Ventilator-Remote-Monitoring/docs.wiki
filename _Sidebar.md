@@ -1,12 +1,14 @@
-### Menu
 #### Requirements
 * [Architecture](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Architecture-Overview)
 * [Ventilator Data Requirements](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Data-Requirements)
+* [Ventilator Integration](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Integration)
 
 #### Rails / Javascript Team
 * Database Architecture
 
 #### Raspberry Pi Team
-* 
+* [REST API: Raspberry PI](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/REST-API:--Raspberry-Pi)
+* [Raspberry Pi SD Card Image Generator Script](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Raspberry-Pi-SD-Card-Image-Generator-Script)
 
 #### Arduino Team
+* [Serial API: Arduino](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Serial-API:-Arduino)
