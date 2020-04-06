@@ -1,4 +1,4 @@
-We've had interested to make our software compatible with the following ventilators:
+We've received interest to make our software compatible with the following ventilators:
 | Design Team | Control Board |
 | ----- | ----- |
 | [MIT E-Vent](https://e-vent.mit.edu/) | Arduino Uno |
