@@ -1,4 +1,4 @@
-This page documents the REST API on each Raspberry Pi.
+The Raspberry Pi runs a Python Flask Server which serves as an API endpoint (e.g. ventilator-1.local/api). This API endpoint is called by the Web Browser Javascript application.
 
 ### Authorization
 TODO: Add API keys
