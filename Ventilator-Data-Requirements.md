@@ -1,4 +1,4 @@
-This data must be retrieved from the ventilator and displayed on the Remote Monitoring Dashboard for the clinician to view.
+This data will be retrieved from the ventilator and displayed on the Remote Monitoring Dashboard for the clinician to view.
 
 Note: these requirements are subject to approval and may change. This list should be considered a starting point for development.
 
