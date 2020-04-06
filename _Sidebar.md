@@ -1,8 +1,12 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+### Menu
+#### Requirements
+* [Architecture](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Architecture-Overview)
+* [Ventilator Data Requirements](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Data-Requirements)
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+#### Rails / Javascript Team
+* Database Architecture
+
+#### Raspberry Pi Team
+* 
+
+#### Arduino Team
