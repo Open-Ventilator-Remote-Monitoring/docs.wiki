@@ -1,1 +1,0 @@
-Each Rapsberry Pi serves a REST API
