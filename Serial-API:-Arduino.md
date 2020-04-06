@@ -1,6 +1,9 @@
-**Assumption:** Ventilator control circuits consist of an Arduino Uno board or equivalent. This assumption may change.
+### Assumptions (subject to change)
+- Ventilator control circuits consist of an Arduino Uno board or equivalent.
+- The Raspberry Pi will communicate with the Arduino over USB Serial. We need to confirm with each ventilator manufacturer that they are not already using USB serial for output. If they are then we will need to find another way to communicate with the Arduino 
 
-**Our Goal:** We need to write an Arduino library to respond to requests from the Raspberry Pi over a serial port via a standard language, similar to the system used for 3D printers, for example: [Reprap G-Code](https://reprap.org/wiki/G-code) and [G-code Marlin Firmware](https://github.com/MarlinFirmware/Marlin/blob/2.0.x/Marlin/src/gcode/gcode.cpp).
+### Our Goal 
+We need to write an Arduino library to respond to requests from the Raspberry Pi over a serial port via a standard language, similar to the system used for 3D printers, for example: [Reprap G-Code](https://reprap.org/wiki/G-code) and [G-code Marlin Firmware](https://github.com/MarlinFirmware/Marlin/blob/2.0.x/Marlin/src/gcode/gcode.cpp).
 
 ### Proposed Concept:
 Request from Raspberry Pi to Arduino (over serial) to get ventilator stats:
