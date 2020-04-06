@@ -8,6 +8,11 @@ The goal of this project is provide a remote monitoring system for low-cost emer
 - Easy to update
 - Interoperable with as many ventilators as possible
 
+### Timeline
+| Target Date | Milestone |
+| ----- | ----- |
+| Fri, 10-Apr-2020 | Bare Bones MVP To Begin Validation Process |
+
 ### Pro's & Cons of this Project
 #### Benefits
 - Rapidly deployable & scalable to thousands of units in 1-2 weeks
