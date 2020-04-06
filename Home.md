@@ -6,6 +6,9 @@ The goal of this project is provide a remote monitoring system for low-cost emer
 | ----- | ----- |
 | Fri, 10-Apr-2020 | Bare Bones MVP To Begin Validation Process |
 
+![](https://drive.google.com/open?id=1-y4_rkgKm2LGd9f4BTo8t_JMyHlPWZLZ)
+[covid19.healthdata.org/projections](https://covid19.healthdata.org/projections)
+
 ### Continuous deployment
 * Each evening - push updates to nightly branch
 * In morning - pull updates from nightly branch
