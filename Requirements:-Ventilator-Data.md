@@ -1,4 +1,4 @@
-## Data retrieved from ventilator and displayed on dashboard (user interface)
+### Data retrieved from ventilator and displayed on dashboard (user interface)
 
 | Data | Units | Type |
 | ----------- | ----------- | ----------- |
