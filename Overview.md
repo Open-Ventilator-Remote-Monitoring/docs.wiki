@@ -6,3 +6,17 @@ The Open Ventilator Remote Monitoring Project provides a system that is:
 - Quickly Scalable
 - Easy to update
 - Interoperable with as many ventilators as possible
+
+### Pro's & Cons of this Project
+#### Benefits
+- Rapidly deployable & scalable to thousands of units in 1-2 weeks
+- Lightweight - uses minimum compute resources (data is not sent to cloud)
+- Minimum hardware requirements for desktop computer and cloud server
+- Cloud based architecture means updates can continuously rolled out
+- Required hardware (Raspberry Pi) is low cost ($5-60), locally sourceable, and available in high volumes
+
+#### Drawbacks
+- Does not use medical grade hardware / software
+- Security - offers only consumer-grade security
+- Reliability - offers only consumer-grade reliability
+- Requires network connection - if hospital does not have wifi it may require running an ethernet cable
