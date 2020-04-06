@@ -1,4 +1,4 @@
-This table summarizes the data the needs to be retrieved from the ventilator and displayed on the user interface dashboard (web browser).
+## Data retrieved from ventilator and displayed on dashboard (user interface)
 
 | Data | Units | Type |
 | ----------- | ----------- | ----------- |
