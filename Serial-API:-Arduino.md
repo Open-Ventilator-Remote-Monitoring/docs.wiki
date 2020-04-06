@@ -14,3 +14,5 @@ Response from Arduino to Raspberry Pi (over serial):
 ```
 ok tidalVolume:635 respiratoryRate:16 ieRatio:1 peakInspiratoryPressure:79 peep:8
 ```
+### Serial Library
+The prototype currently uses the built-in [Arduino Serial Library](https://www.arduino.cc/reference/en/language/functions/communication/serial/). We need to investigate the reliability of this library. We may need to write our own serial communication library, similar to that in the [Marlin firmware](https://github.com/MarlinFirmware/Marlin/tree/2.0.x/Marlin/src/core).
