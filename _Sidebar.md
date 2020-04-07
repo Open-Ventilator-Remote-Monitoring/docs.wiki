@@ -8,6 +8,7 @@
 
 #### Rails / Javascript Team
 * [Database Architecture](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Database-Architecture)
+* [Dashboard Interface Reqs](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Dashboard-Interface-Reqs.)
 
 #### Raspberry Pi Team
 * [REST API: Raspberry PI](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/REST-API:--Raspberry-Pi)
