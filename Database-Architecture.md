@@ -1,4 +1,6 @@
-### Rails / Postgres Proposed Database Architecture:
+### Proposed Rails/Postgres Database Architecture:
+
+![](https://docs.google.com/drawings/d/e/2PACX-1vTlYFurGofb3r58xmC3vQ_jC9nsgqBIremq6gHsDykJwIJvsyiGh4UPpSo79-nVI-FilTT7yiS7CTIZ/pub?w=878&h=665)
 
 ```ruby
 ActiveRecord::Schema.define(version: xxxxxxxxxxx) do
