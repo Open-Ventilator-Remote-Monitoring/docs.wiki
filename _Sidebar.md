@@ -3,8 +3,8 @@
 * [Architecture](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Architecture-Overview)
 
 #### Requirements
-* [Ventilator Data Requirements](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Data-Requirements)
-* [Ventilator Integration](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Integration)
+* [Data Requirements](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Data-Requirements)
+* [Integration](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Integration)
 
 #### Rails / Javascript Team
 * [Database Architecture](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Database-Architecture)
