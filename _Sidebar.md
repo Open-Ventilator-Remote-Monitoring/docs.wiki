@@ -3,6 +3,7 @@
 * [Architecture](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Architecture-Overview)
 
 #### Requirements
+* [Audio Monitoring](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Audio-Monitoring-Requirements)
 * [Data Requirements](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Data-Requirements)
 * [Integration](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Integration)
 
