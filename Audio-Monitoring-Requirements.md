@@ -6,3 +6,11 @@
 * Classify single tones (MVP)
 * Classify melodies
 * Replay on the central monitoring computer a subset of the signals received from the individual hardware devices
+
+### Tones to Classify
+ToDo: Fill out list of tones here
+| Frequency (Hz) | Label |
+| ----- | ----- |
+| __ | Tone 1 |
+| __ | Tone 2 |
+| __ | Tone 3 |
