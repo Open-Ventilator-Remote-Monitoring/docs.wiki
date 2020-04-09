@@ -8,7 +8,7 @@
 * Replay on the central monitoring computer a subset of the signals received from the individual hardware devices
 
 ### Tones to Classify
-ToDo: Fill out list of tones here
+ToDo: Gather list of tones to classify
 | Frequency (Hz) | Label |
 | ----- | ----- |
 | _< freq >_ | _<Tone 1>_ |
