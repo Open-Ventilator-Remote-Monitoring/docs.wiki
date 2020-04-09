@@ -11,6 +11,6 @@
 ToDo: Fill out list of tones here
 | Frequency (Hz) | Label |
 | ----- | ----- |
-| __ | Tone 1 |
-| __ | Tone 2 |
-| __ | Tone 3 |
+| _< freq >_ | _<Tone 1>_ |
+| _< freq >_ | _<Tone 2>_ |
+| _< freq >_ | _<Tone 3>_ |
