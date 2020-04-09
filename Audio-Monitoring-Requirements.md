@@ -1,7 +1,7 @@
 ### Requirements
 * Create a central dashboard to monitor audio output of several remote hardware devices
 * Develop a model to classify audio signals and assign labels
-* Microphone attached to Raspberry Pi (via USB or ADC input)
+* Microphone attached to Raspberry Pi (via USB or ADC input pin)
 * Raspberry Pi serves as both signal acquisition device and HTTP API endpoint
 * Classify single tones (MVP)
 * Classify melodies
