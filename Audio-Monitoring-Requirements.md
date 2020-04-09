@@ -4,7 +4,7 @@
 * Microphone attached to Raspberry Pi (need to find a good microphone)
 * Raspberry Pi serves as both signal acquisition device and HTTP API endpoint
 * Classify single tones (MVP)
-* Classify melodies
+* Classify melodies (in the future)
 * Replay on the central monitoring computer a subset of the signals received from the individual hardware devices
 
 ### Tones to Classify
