@@ -19,3 +19,6 @@
 
 #### Arduino Team
 * [Serial API: Arduino](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Serial-API:-Arduino)
+
+#### Validation
+* [Hazard/Risk Analysis](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Hazard---Risk-Analysis)
