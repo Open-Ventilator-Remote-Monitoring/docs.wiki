@@ -1,6 +1,7 @@
 #### Overview
 * [Home](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/home)
 * [Architecture](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Architecture-Overview)
+* [Deployment Options](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Deployment-Options)
 
 #### Requirements
 * [Audio Monitoring](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Audio-Monitoring-Requirements)
