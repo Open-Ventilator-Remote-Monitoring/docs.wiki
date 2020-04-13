@@ -84,3 +84,6 @@
 `rails db:create`
 
 `rails db:migrate`
+
+### **Start the development server, (note the --binding will make it world accessible)**
+`rails s --binding=0.0.0.0`
