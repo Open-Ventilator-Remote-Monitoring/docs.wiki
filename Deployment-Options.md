@@ -1,4 +1,4 @@
-### MGB/Partners Requirements
+### MGB/Partners Requirements for Deployment
 * Need to have encrypted communication between endpoints: rails-to-dashboard and dashboard-to-pi
 * Need to maintain Quality of Service (QOS) for alarms
 * Need to be able to connect to raspberry pi's via either ethernet or wifi (with encryption)
@@ -8,7 +8,12 @@
 ### Additional General Requirements/Goals
 * Seek to minimize configuration headaches and maximize portability where possible. Potential solutions include dockerizing code, using a Platform-as-a-Service (Paas) such as [nanobox](https://nanobox.io/) with [vultr](https://www.vultr.com/) or [heroku](https://www.heroku.com/). This will save hospital IT teams the need to maintain the software.
 
-
+### Options for Deployment
+| Nanobox/Vultr/ZeroTier | Heroku/Pi-Security-Certs |
+| ----- | ----- |
+|  |  |
+|  |  |
+|  |  |
 
 
 
