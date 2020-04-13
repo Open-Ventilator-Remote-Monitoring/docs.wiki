@@ -65,6 +65,8 @@
 
 **Create user 'user'**
 
+**IMPORTANT NOTE: The 'user' should be the user account name running this process. Swap it with your username**
+
 `sudo -u postgres createuser user -s`
 
 ### **Ventilator Specific Install Scripts**
