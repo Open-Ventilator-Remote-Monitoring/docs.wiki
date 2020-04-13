@@ -8,6 +8,7 @@
 * [Integration](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Integration)
 
 #### Rails / Javascript Team
+* [Install Ubuntu 18.04](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Rails-Installation-Ubuntu-18.04)
 * [Database Architecture](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Database-Architecture)
 * [Dashboard Interface Reqs](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Dashboard-Interface-Reqs.)
 
