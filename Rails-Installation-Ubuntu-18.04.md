@@ -89,3 +89,5 @@
 
 ### **Start the development server, (note the --binding will make it world accessible)**
 `rails s --binding=0.0.0.0`
+
+### **Note: will by default server on port 3000. It will take a minute after the first time you visit the webpage for it to display**
