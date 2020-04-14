@@ -1,4 +1,4 @@
-Software Requirements Specification (SRS) - Phase I
+## Software Requirements Specification (SRS) - Phase I
 
 ### Intended Use
 * Receive signal from Soundear monitoring device and send it to central monitoring station
