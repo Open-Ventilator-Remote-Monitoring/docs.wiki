@@ -11,4 +11,4 @@
 | Web Application <-> Raspberry Pi | HTTP |
 | Raspberry Pi <-> Arduino | Serial |
 
-![](https://docs.google.com/drawings/d/e/2PACX-1vSXvw0ErpGFBsKOZSkZQ8YRrTOmLgkKpX_AU-EcN_fl161Hc9JzWbpKGDImnNINgBIpgF3xGhZXLFLT/pub?w=960&h=720)
+See [Deployment Options](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Deployment-Options) for charts & diagrams on different deployments.
