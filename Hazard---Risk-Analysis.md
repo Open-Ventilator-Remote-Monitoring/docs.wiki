@@ -7,4 +7,4 @@
 | Serial data might get corrupted between Ventilator and Raspberry Pi | Added checksum |
 |  |  |
 
-* Make a fault tree
+* Make a fault tree - need to understand what can go wrong and how we can mitigate it
