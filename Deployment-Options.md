@@ -14,13 +14,6 @@
 ### Option #2 - Use ZeroTier to Create a Virtual LAN
 ![](https://docs.google.com/drawings/d/e/2PACX-1vRhONgNrBy_s1yfw71LLSka1Ego2S49Hp9b1u27-MMLWUmf7KctkJ2iHOYURSPyEH1YQ7pvwJLYOE4o/pub?w=960&h=720)
 
-### Options for Deployment
-| Nanobox/Vultr/ZeroTier | Heroku/Pi-Security-Certs |
-| ----- | ----- |
-|  |  |
-|  |  |
-|  |  |
-
 
 
 
