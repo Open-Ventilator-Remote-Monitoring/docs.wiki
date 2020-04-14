@@ -1,5 +1,5 @@
 ## Phase I
-* Receive signal from Soundear device (which listens to the ventilator)
+* Receive signal from Soundear device (which listens to the ventilator) and then send to central monitoring dashboard
 
 ## Phase II
 * Receive sound from ventilator, perform Digital Signal Processing (DSP) on that signal, send the result to the central monitoring station
