@@ -1,8 +1,10 @@
 
 | Potential Hazard / Risk | Mitigation Strategy |
 | ----- | ----- |
+| Web browser misses an alarm |  |
+| The ventilator does not have alarm |  |
 | If connection to ventilator dies, the dashboard might display old data | Added error handling to the dashboard to alert if the connection dies |
 | Serial data might get corrupted between Ventilator and Raspberry Pi | Added checksum |
 |  |  |
-|  |  |
-|  |  |
+
+* Make a fault tree
