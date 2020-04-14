@@ -25,6 +25,22 @@ Installing ZeroTier is simple, quick and easy!
 
 #### Install Zero Tier on the Dashboard Computer
 1. Download the ZeroTier Installer for [Windows](https://download.zerotier.com/dist/ZeroTier%20One.msi) or [Mac](https://download.zerotier.com/dist/ZeroTier%20One.pkg) (Reference: [ZeroTier Downloads Page](https://www.zerotier.com/download/)).
-2.
+2. Check that your install is working by running `sudo zerotier-cli status`. Take note of your network id.
+3. Request to join your ZeroTier Network `sudo zerotier-cli join ################`, where `################` is the Network ID of the Network you created previously
+
+#### Install Zero Tier on the Raspberry Pi
+1. Install ZeroTier from the command line: `curl -s https://install.zerotier.com | sudo bash`
+2. Check that your install is working by running `sudo zerotier-cli status`
+3. Request to join your ZeroTier Network `sudo zerotier-cli join ################`
+
+#### Enable Network Access for the Dashboard Computer and Raspberry Pi
+1. my.zerotier.com > Networks > Your Network > Members
+2. Check the boxes next to the ID's of the Dashboard Computer and Raspberry Pi
+3. Take note of the IP addresses for each
+
+#### Test your network connection
+1. On each client, run the following: `sudo zerotier-cli listnetworks` You should see your network appear with a status code of 200 (OK)
+2. On each client, run `ping <IPADDRESS>` where IPADDRESS is the IP Address of another node on the ZeroTier network as listed on my.zerotier.com. From the dashboard computer, run `ping ventilator-1.local` where ventilator-1.local is the hostname of a ventilator on the network.
+
 
 
