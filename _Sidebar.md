@@ -4,6 +4,7 @@
 * [Deployment Options](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Deployment-Options)
 
 #### Requirements
+* [SRS](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Software-Requirements-Specification-(SRS))
 * [Audio Monitoring](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Audio-Monitoring-Requirements)
 * [Data Requirements](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Data-Requirements)
 * [Integration](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Integration)
