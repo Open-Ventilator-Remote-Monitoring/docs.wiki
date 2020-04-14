@@ -14,6 +14,17 @@
 ### Option #2 - Use ZeroTier to Create a Virtual LAN
 ![](https://docs.google.com/drawings/d/e/2PACX-1vRhONgNrBy_s1yfw71LLSka1Ego2S49Hp9b1u27-MMLWUmf7KctkJ2iHOYURSPyEH1YQ7pvwJLYOE4o/pub?w=960&h=720)
 
+### How to Install Zero Tier
+Installing ZeroTier is simple, quick and easy!
+#### Sign up for a ZeroTier Account
+1. Go to my.zerotier.com
+2. Sign up for an account
+3. Log in
+4. Under the `Networks` menu, select `+ Create A Network`
+5. Give your network a name
 
+#### Install Zero Tier on the Dashboard Computer
+1. Download the ZeroTier Installer for [Windows](https://download.zerotier.com/dist/ZeroTier%20One.msi) or [Mac](https://download.zerotier.com/dist/ZeroTier%20One.pkg) (Reference: [ZeroTier Downloads Page](https://www.zerotier.com/download/)).
+2.
 
 
