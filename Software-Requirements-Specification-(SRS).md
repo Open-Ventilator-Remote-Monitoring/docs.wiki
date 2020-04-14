@@ -1,5 +1,6 @@
 ### Software Requirements Specification (SRS)
-Intended Use
+### Intended Use
+* 
 ### Assumptions
 * 
 ### Functional and Capability Requirements
