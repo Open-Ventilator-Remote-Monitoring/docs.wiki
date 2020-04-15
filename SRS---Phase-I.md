@@ -5,10 +5,17 @@
 
 ### Assumptions
 * 
+
 ### Functional and Capability Requirements
 * 
+
 ### Software System Inputs and Outputs
-* 
+#### Inputs
+* 2.5mm headphone jack from soundear device using 5v logic. 5V high means no alarm - all ok. 0V low means alarm is triggered.
+* Inputs from user interface
+#### Outputs
+* Outputs are on the user interface / web browser: each device shows up as a separate line. Each line displays the current status of the device. Alarms are shown with bold background colors. 
+
 ### Internal and External Interfaces
 * 
 ### Software-driven Alarms, Warnings, and Messages
