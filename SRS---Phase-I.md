@@ -1,13 +1,13 @@
 ## Software Requirements Specification (SRS) - Phase I
 
 ### Intended Use
-* Receive signal from Soundear monitoring device and send it to central monitoring station
+* Provide a central dashboard to monitor multiple soundear devices which in turn monitor Zoll ventilators
 
 ### Assumptions
 * 
 
 ### Functional and Capability Requirements
-* 
+* Receive signal from Soundear monitoring device and send it to central monitoring station
 
 ### Software System Inputs and Outputs
 #### Inputs
@@ -17,9 +17,15 @@
 * Outputs are on the user interface / web browser: each device shows up as a separate line. Each line displays the current status of the device. Alarms are shown with bold background colors. 
 
 ### Internal and External Interfaces
+#### Internal Interfaces:
 * 
+#### External Interfaces:
+* Soundear 2.5mm "soundbuster" output
+* Mouse/Keyboard/Monitor at the User/Clinician station
+
 ### Software-driven Alarms, Warnings, and Messages
 * 
+
 ### Security Requirements
 * 
 ### Human Factors / Usability Engineering Requirements
