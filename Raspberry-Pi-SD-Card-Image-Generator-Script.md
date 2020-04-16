@@ -18,3 +18,8 @@ Options for hosting this app:
 * Desktop app
 * Cloud app (possible on heroku server)
 
+## Security Certificates
+### Overview
+Each Raspberry Pi needs it's own security certificate which is signed by our Root Certificate. We manually instruct the host computers' operating system to trust this Root Certificate, which in turn allows the web browser to trust any certificate signed by that Root Certificate.
+
+
