@@ -3,7 +3,7 @@
 Each Raspberry Pi needs it's own security certificate which is signed by our Root Certificate. We manually instruct the host computers' operating system to trust this Root Certificate, which in turn allows the web browser to trust any certificate signed by that Root Certificate. Why not just get the individual pi certificates signed by Let's Encrypt? Our pi certificates use internal (.local) hostnames and Let's Encrypt will not sign certificates for internal hostnames.
 Before you begin, make sure you have [openssl](https://www.openssl.org/) installed on your system
 
-Currently this process is manual - **TODO:** automate this process in the Raspberry Pi [SD Card Image Generation Script](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Raspberry-Pi-SD-Card-Image-Generator-Script).
+Currently this process is manual. **TODO:** automate this process in the Raspberry Pi [SD Card Image Generation Script](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Raspberry-Pi-SD-Card-Image-Generator-Script).
 
 Note: This guide has been adapted from [Daksh Shah's Guide](https://www.freecodecamp.org/news/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec/) and [Miguel Grinberg's Guide](https://blog.miguelgrinberg.com/post/running-your-flask-application-over-https). Big shout-out to them both.
 
