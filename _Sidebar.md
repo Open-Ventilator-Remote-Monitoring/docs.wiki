@@ -1,5 +1,6 @@
 #### Overview
 * [Home](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/home)
+* [SSL Certificates](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/SSL-Certificates)
 
 #### Validation
 * [SRS](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/SRS---Phase-I)
