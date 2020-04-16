@@ -71,7 +71,10 @@ openssl x509 -req -in server.csr -CA rootCA.pem -CAkey rootCA.key -CAcreateseria
 The security certificate is stored in server.crt
 
 ### Add the new certificate to the raspberry pi
-1. Copy the files over to the raspberry pi's flask working directory
+1. Copy the **server.key** and **server.crt** files over to the raspberry pi's flask working directory. For example, to use SCP to copy the server.key from your current directory to the /flaskapp directory on the raspberry pi at, you might use: 
+```
+scp server.crt pi@ventilator-1.local:/home/pi/flaskapp
+```
 2. If you haven't already done so, update the start.sh script on the raspberry pi to start the gunicorn web server with the security certificate you just created:
 ```
 gunicorn --certfile server.crt --keyfile server.key --bind ${LISTEN}:${PORT} 'wsgi:create_app()'
