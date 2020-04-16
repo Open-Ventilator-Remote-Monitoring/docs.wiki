@@ -4,11 +4,7 @@ The goal of this project is provide a remote monitoring system for low-cost emer
 ### Timeline
 | Target Date | Milestone |
 | ----- | ----- |
-| Fri, 10-Apr-2020 | Bare Bones MVP To Begin Validation Process |
-
-![](https://docs.google.com/drawings/d/e/2PACX-1vSbvisTo9ZDuLB3LjaSoMMXdLp-qMB9lWplGCE9PbOsoex3yD7rOOhGMliPI33L7qiUjeP2Z7tua9eD/pub?w=480&h=360)
-
-[covid19.healthdata.org/projections](https://covid19.healthdata.org/projections)
+| Mon, 20-Apr-2020 | Bare Bones MVP To Begin Testing in Lab |
 
 ### Continuous deployment
 * Each evening - push updates to nightly branch
