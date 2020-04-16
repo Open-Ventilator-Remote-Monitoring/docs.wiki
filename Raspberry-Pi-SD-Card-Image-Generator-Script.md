@@ -60,10 +60,41 @@ CN = ventilator-1.local
 ```
 Substitute the appropriate values for State, City, Organization, Unit, and Email.
 
-The Common Name (CN) is **very important** - be sure to the exact device hostname (with a .local extension), as it appears exactly in the raspberry pi's /etc/hostname and /etc/hosts files. This is important because the security certificate we will generate will only be valid for this hostname.
+The Common Name (`CN`) is **very important** - be sure to the exact raspberry pi hostname (with a .local extension), as it appears exactly in the raspberry pi's /etc/hostname and /etc/hosts files. This is important because the security certificate we will generate will only be valid for this hostname.
 
+2. Create a `v3.ext` file with the following content:
+```
+authorityKeyIdentifier=keyid,issuer
+basicConstraints=CA:FALSE
+keyUsage = digitalSignature, nonRepudiation, keyEncipherment, dataEncipherment
+subjectAltName = @alt_names
 
+[alt_names]
+DNS.1 = ventilator-1.local
+```
+Again, for the `DNS.1` value, be sure to enter the exact rapsberry pi hostname.
 
+3. Create certificate key for this rapsberry pi:
+```
+openssl req -new -sha256 -nodes -out server.csr -newkey rsa:2048 -keyout server.key -config <( cat server.csr.cnf )
+```
+The key is stored in `server.key`
 
+4. Create a security certificate for this raspberry pi:
+```
+openssl x509 -req -in server.csr -CA rootCA.pem -CAkey rootCA.key -CAcreateserial -out server.crt -days 500 -sha256 -extfile v3.ext
+```
+The security certificate is stored in server.crt
+
+### Add the new certificate to the raspberry pi
+1. Copy the files over to the raspberry pi's flask working directory
+2. If you haven't already done so, update the start.sh script on the raspberry pi to start the gunicorn web server with the security certificate you just created:
+```
+gunicorn --certfile server.crt --keyfile server.key --bind ${LISTEN}:${PORT} 'wsgi:create_app()'
+```
+3. When you start the webserver, be sure to start it with port 443 (instead of port 80), e.g.:
+```
+FLASK_ENV=development FLASK_PORT=443 ./start.sh
+```
 
 
