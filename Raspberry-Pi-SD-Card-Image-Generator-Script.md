@@ -40,7 +40,26 @@ Perform this step on the computer that will run the web browser (React) app. Aft
 5. Select the `Trust` Menu
 6. Set the `When using this certificate:` value to `Always Trust`
 
-### 
+### Create a security certificate for one raspberry pi
+1. Create a `server.csr.cnf` file with the following content:
+```
+[req]
+default_bits = 2048
+prompt = no
+default_md = sha256
+distinguished_name = dn
+
+[dn]
+C=US
+ST=EnterYourState
+L=EnterYourCity
+O=EnterYourOrganization
+OU=EnterYourOrganizationUnit
+emailAddress=EnterYourEmailAddress
+CN = ventilator-1.local
+```
+Substitute the appropriate values for State, City, Organization, Unit, and Email.
+The Common Name is very important, be sure to the exact device hostname (with a .local extension), as it appears exactly in the raspberry pi's /etc/hostname and /etc/hosts files. This is important because the security certificate we will generate will only be valid for this hostname.
 
 
 
