@@ -97,4 +97,10 @@ gunicorn --certfile server.crt --keyfile server.key --bind ${LISTEN}:${PORT} 'ws
 FLASK_ENV=development FLASK_PORT=443 ./start.sh
 ```
 
-
+### Test the security certificate
+1. Open a web browser on the same computer that you previously instructed to trust the Root Security Certificate.
+2. Make a GET request to the raspberry pi's API secure endpoint, e.g.:
+```
+https://ventilator-1.local/api/ventilator
+```
+You should receive a valid JSON response.
