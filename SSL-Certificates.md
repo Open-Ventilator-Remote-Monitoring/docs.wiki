@@ -76,7 +76,7 @@ The security certificate is stored in server.crt
 ```
 gunicorn --certfile server.crt --keyfile server.key --bind ${LISTEN}:${PORT} 'wsgi:create_app()'
 ```
-3. When you start the webserver, be sure to start it with port 443 (instead of port 80), e.g.:
+3. When you start the webserver, be sure to instruct it to listen on port 443 (instead of port 80), e.g.:
 ```
 FLASK_ENV=development FLASK_PORT=443 ./start.sh
 ```
