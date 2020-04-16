@@ -1,13 +1,14 @@
 The Raspberry Pi runs a Python Flask Server which serves as an API endpoint (e.g. ventilator-1.local/api). This API endpoint is called by the Web Browser Javascript application.
 
 ### Authorization
-TODO: Add API keys
+
+If the Ventilator record in the back-end database has an "api-key" field othat is non-empty, the web browser will include the API KEY in every request to the Raspberry Pi. The value of the Authorization header shall be 'OpenVentApiKeyV1' followed by a single space, followed by the api_key (with any leading and trailing white space removed).
 
 Example:  
 ```
 GET /api/ventilator HTTP/1.1
 Host: ventilator-1.local
-X-Api-Key: abcdef...
+Authorization: OpenVentApiKeyV1 api_key_goes_here
 ``` 
 
 ### Content Type
