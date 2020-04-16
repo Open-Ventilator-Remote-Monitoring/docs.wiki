@@ -11,6 +11,7 @@
 | Web Application <-> Raspberry Pi | HTTPS |
 | Raspberry Pi <-> Arduino | Serial |
 
-![](https://docs.google.com/drawings/d/e/2PACX-1vSXvw0ErpGFBsKOZSkZQ8YRrTOmLgkKpX_AU-EcN_fl161Hc9JzWbpKGDImnNINgBIpgF3xGhZXLFLT/pub?w=960&h=720)
+### MVP Architecture
+![](https://docs.google.com/drawings/d/e/2PACX-1vSQ21mqhgCu-EVvKzug0rxqUnNBenCfdud_fF4higiQOlfnWk2Y4_OS2YQ0iJeB11u33TG9t5s-R7Z1/pub?w=960&h=720)
 
 See [Deployment Options](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Deployment-Options) additional deployment options.
