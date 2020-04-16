@@ -5,7 +5,7 @@ Before you begin, make sure you have [openssl](https://www.openssl.org/) install
 
 Right now this process is manual - **TODO:** automate this process in the Raspberry Pi [SD Card Image Generation Script](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Raspberry-Pi-SD-Card-Image-Generator-Script).
 
-Note: This guide has been adapted from [Daksh Shah's Guide](https://www.freecodecamp.org/news/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec/) and [Miguel Grinberg's Guide](https://blog.miguelgrinberg.com/post/running-your-flask-application-over-https). Shout-out to them both.
+Note: This guide has been adapted from [Daksh Shah's Guide](https://www.freecodecamp.org/news/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec/) and [Miguel Grinberg's Guide](https://blog.miguelgrinberg.com/post/running-your-flask-application-over-https). Big shout-out to them both.
 
 ### Generate a Root Key (rootCA.key)
 1. `openssl genrsa -des3 -out rootCA.key 2048`
