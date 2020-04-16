@@ -59,7 +59,8 @@ emailAddress=EnterYourEmailAddress
 CN = ventilator-1.local
 ```
 Substitute the appropriate values for State, City, Organization, Unit, and Email.
-The Common Name is very important, be sure to the exact device hostname (with a .local extension), as it appears exactly in the raspberry pi's /etc/hostname and /etc/hosts files. This is important because the security certificate we will generate will only be valid for this hostname.
+
+The Common Name (CN) is **very important** - be sure to the exact device hostname (with a .local extension), as it appears exactly in the raspberry pi's /etc/hostname and /etc/hosts files. This is important because the security certificate we will generate will only be valid for this hostname.
 
 
 
