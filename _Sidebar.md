@@ -19,8 +19,8 @@
 * [Dashboard Interface Reqs](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Dashboard-Interface-Reqs.)
 
 #### Raspberry Pi Team
-* [REST API: Raspberry PI](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/REST-API:--Raspberry-Pi)
-* [Raspberry Pi SD Card Image Generator Script](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Raspberry-Pi-SD-Card-Image-Generator-Script)
+* [REST API: RPi](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/REST-API:--Raspberry-Pi)
+* [RPi SD Card Image Generator](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Raspberry-Pi-SD-Card-Image-Generator-Script)
 
 #### Arduino Team
 * [Serial API: Arduino](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Serial-API:-Arduino)
