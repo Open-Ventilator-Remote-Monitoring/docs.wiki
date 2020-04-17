@@ -10,6 +10,9 @@ Authorization: OpenVentApiKeyV1 api_key_goes_here
 ``` 
 
 #### Response from Raspberry Pi to web browser app:
+
+Note: The JSON Schema for this response is [here](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/API-JSON-Schema)
+
 ```
 HTTP/1.1 200 OK
 Content-Type: application/json
