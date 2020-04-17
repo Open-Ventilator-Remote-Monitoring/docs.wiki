@@ -63,6 +63,11 @@ Content-Type: application/json
 }
 ```
 
+Notes:
+
+* The RP can be in multiple roles. For each role that has a value of true, there should be a key within the object matching the role name.
+* The timestamp in the device object is the time the RP is responding to the API. The timestamps in "ventilatorDataMonitor" and "ventilatorAlarmMonitor" are the times when that measurement was captured on the RP. All times shall be represented in ISO-8601 format and shall be in UTC.
+* The monitor can raise multiple alerts by having multiple keys with a value of true.
 
 ### Authorization
 
