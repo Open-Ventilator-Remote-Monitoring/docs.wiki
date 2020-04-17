@@ -3,7 +3,7 @@ The Raspberry Pi runs a Python Flask Server which serves as an API endpoint (e.g
 ### Proposed Updated API 17-Apr-2020 - Work in Progress
 We need to create a more abstract API which can accommodate both Ventilators and Soundear devices. Here is a proposed spec:
 
-### Initial GET request to pi to determine datatype:
+### GET request to Raspberry Pi (connected to soundear):
 ```
 GET /api/soundear HTTP/1.1
 Host: ventilator-1.local
@@ -20,8 +20,6 @@ Content-Type: application/json
     }
 }
 ```
-
-
 
 ### Authorization
 
