@@ -13,6 +13,7 @@
 * [Data Requirements](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Data-Requirements)
 * [Integration](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Ventilator-Integration)
 * [Deployment Options](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Deployment-Options)
+* [User Roles and Privileges](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/User-Roles-and-Privileges)
 
 #### Rails / Javascript Team
 * [Install Ubuntu 18.04](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Rails-Installation-Ubuntu-18.04)
