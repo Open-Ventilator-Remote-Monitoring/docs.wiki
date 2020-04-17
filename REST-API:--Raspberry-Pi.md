@@ -19,11 +19,11 @@ Content-Type: application/json
     "id": "xxxxx",
     "currentTime": "2020-04-17T11:58:00Z",
     "roles": {
-      "ventilatorAlarmMonitor": true,
+      "ventilatorAlarmSoundMonitor": true,
       "ventilatorDataMonitor": false
     }
   },
-  "ventilatorAlarmMonitor":
+  "ventilatorAlarmSoundMonitor":
   {
     "timestamp": "2020-04-17T11:58:00Z",
     "status": {
