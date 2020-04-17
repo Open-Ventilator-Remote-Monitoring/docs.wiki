@@ -1,6 +1,10 @@
 ### Goals
 The goal of this project is provide a remote monitoring system for low-cost emergency ventilators that is: Low cost, Lightweight, Quick to deploy, Quickly Scalable, Easy to update, Interoperable with as many ventilators as possible.
 
+### Documentation
+* This wiki provides general documentation on requirements, specs, etc
+* The individual project repo README docs (e.g. [rails app](https://github.com/Open-Ventilator-Remote-Monitoring/ventilator-remote-monitoring), [rapsberry pi app](https://github.com/Open-Ventilator-Remote-Monitoring/remote-ventilator-monitor-pi), [arduio-app](https://github.com/Open-Ventilator-Remote-Monitoring/ventilator-monitor-arduino))
+ contain information only on how to set up a development environment on that platform. 
 ### Timeline
 | Target Date | Milestone |
 | ----- | ----- |
