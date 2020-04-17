@@ -10,10 +10,6 @@ The goal of this project is provide a remote monitoring system for low-cost emer
 | ----- | ----- |
 | Mon, 20-Apr-2020 | Bare Bones MVP To Begin Testing in Lab |
 
-### Continuous deployment
-* Each evening - push updates to nightly branch
-* In morning - pull updates from nightly branch
-
 ### Pro's & Cons of this Project
 #### Benefits
 - Rapidly deployable & scalable to thousands of units in 1-2 weeks
