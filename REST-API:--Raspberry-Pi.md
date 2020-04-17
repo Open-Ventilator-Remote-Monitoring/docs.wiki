@@ -14,7 +14,6 @@ Authorization: OpenVentApiKeyV1 api_key_goes_here
 HTTP/1.1 200 OK
 Content-Type: application/json
 
-```
 {
   "device": {
     "id": "xxxxx",
@@ -59,10 +58,10 @@ Content-Type: application/json
       }
     },
     "alerts": {
-
     }
   }
 }
+```
 
 
 ### Authorization
