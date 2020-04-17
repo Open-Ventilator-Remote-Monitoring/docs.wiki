@@ -51,11 +51,11 @@ Content-Type: application/json
         "value": "8",
         "uom": "CMH2O"
       },
-      "respiratoryRateInBreathsPerMinute": {
+      "respiratoryRate": {
         "value": "16",
         "uom": "breathsPerMinute"
       },
-      "tidalVolumeIn": {
+      "tidalVolume": {
         "value": "635",
         "uom": "ml/kg"
       }
