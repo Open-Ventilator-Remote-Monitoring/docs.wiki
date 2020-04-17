@@ -4,7 +4,7 @@ The Raspberry Pi runs a Python Flask Server which serves as an API endpoint (e.g
 
 #### GET request to Raspberry Pi (connected to soundear):
 ```
-GET /api/status HTTP/1.1
+GET /api/v1/status HTTP/1.1
 Host: ventilator-1.local
 Authorization: OpenVentApiKeyV1 api_key_goes_here
 ``` 
