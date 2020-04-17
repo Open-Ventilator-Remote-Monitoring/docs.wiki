@@ -14,11 +14,10 @@ Response from Raspberry Pi to web browser app:
 HTTP/1.1 200 OK
 Content-Type: application/json
 {
-  "soundear": [
+  "soundear": 
     {
       "soundbusterOutput": "5V", 
     }
-  ]
 }
 ```
 
