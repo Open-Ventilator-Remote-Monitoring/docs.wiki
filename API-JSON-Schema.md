@@ -123,7 +123,7 @@
                 "uom"
               ]
             },
-            "respiratoryRateInBreathsPerMinute": {
+            "respiratoryRate": {
               "type": "object",
               "properties": {
                 "value": {
@@ -139,7 +139,7 @@
                 "uom"
               ]
             },
-            "tidalVolumeIn": {
+            "tidalVolume": {
               "type": "object",
               "properties": {
                 "value": {
