@@ -1,5 +1,70 @@
 The Raspberry Pi runs a Python Flask Server which serves as an API endpoint (e.g. ventilator-1.local/api). This API endpoint is called by the Web Browser Javascript application.
 
+### API
+
+#### GET request to Raspberry Pi (connected to soundear):
+```
+GET /api/status HTTP/1.1
+Host: ventilator-1.local
+Authorization: OpenVentApiKeyV1 api_key_goes_here
+``` 
+
+#### Response from Raspberry Pi to web browser app:
+```
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+```
+{
+  "device": {
+    "id": "xxxxx",
+    "currentTime": "2020-04-17 11:58:00 UTC",
+    "roles": {
+      "ventilatorAlarmMonitor": true,
+      "ventilatorDataMonitor": false
+    }
+  },
+  "ventilatorAlarmMonitor":
+  {
+    "timestamp": "2020-04-17 11:58:00 UTC",
+    "status": {
+
+    },
+    "alerts": {
+      "audioAlarm": true
+    }
+  },
+  "ventilatorDataMonitor": {
+    "timestamp": "2020-04-17 11:58:00 UTC",
+    "status": {
+      "ieRatio": {
+        "value": "1/3",
+        "uom": "ratio"
+      },
+      "peakInspiratoryPressure": {
+        "value": "79",
+        "uom": "CMH2O"
+      },
+      "peep": {
+        "value": "8",
+        "uom": "CMH2O"
+      },
+      "respiratoryRateInBreathsPerMinute": {
+        "value": "16",
+        "uom": "BreathsPerMinute"
+      },
+      "tidalVolumeIn": {
+        "value": "635",
+        "uom": "ml/kg"
+      }
+    },
+    "alerts": {
+
+    }
+  }
+}
+
+
 ### Authorization
 
 If the Ventilator record in the back-end database has an "api-key" field that is non-empty, the web browser will include the API KEY in every request to the Raspberry Pi. The value of the Authorization header shall be 'OpenVentApiKeyV1' followed by a single space, followed by the api_key (with any leading and trailing white space removed).
