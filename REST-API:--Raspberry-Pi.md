@@ -17,7 +17,7 @@ Content-Type: application/json
 {
   "device": {
     "id": "xxxxx",
-    "currentTime": "2020-04-17 11:58:00 UTC",
+    "currentTime": "2020-04-17T11:58:00Z",
     "roles": {
       "ventilatorAlarmMonitor": true,
       "ventilatorDataMonitor": false
@@ -25,7 +25,7 @@ Content-Type: application/json
   },
   "ventilatorAlarmMonitor":
   {
-    "timestamp": "2020-04-17 11:58:00 UTC",
+    "timestamp": "2020-04-17T11:58:00Z",
     "status": {
 
     },
@@ -34,7 +34,7 @@ Content-Type: application/json
     }
   },
   "ventilatorDataMonitor": {
-    "timestamp": "2020-04-17 11:58:00 UTC",
+    "timestamp": "2020-04-17T11:58:00Z",
     "status": {
       "ieRatio": {
         "value": "1/3",
