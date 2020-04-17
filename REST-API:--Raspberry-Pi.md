@@ -50,7 +50,7 @@ Content-Type: application/json
       },
       "respiratoryRateInBreathsPerMinute": {
         "value": "16",
-        "uom": "BreathsPerMinute"
+        "uom": "breathsPerMinute"
       },
       "tidalVolumeIn": {
         "value": "635",
