@@ -9,6 +9,7 @@ GET /api/soundear HTTP/1.1
 Host: ventilator-1.local
 Authorization: OpenVentApiKeyV1 api_key_goes_here
 ``` 
+
 #### Response from Raspberry Pi to web browser app:
 ```
 HTTP/1.1 200 OK
@@ -44,7 +45,7 @@ API Call from web browser app to Raspberry Pi:
 ```
 GET /api/ventilator HTTP/1.1
 Host: ventilator-1.local
-X-Api-Key: abcdef...
+Authorization: OpenVentApiKeyV1 api_key_goes_here
 ``` 
 
 Response from Raspberry Pi to web browser app:
@@ -63,5 +64,6 @@ Content-Type: application/json
   ]
 }
 ```
+
 ### Secure Socket Layer (SSL)
 TODO: Implement security certificates on the Raspberry Pi's
