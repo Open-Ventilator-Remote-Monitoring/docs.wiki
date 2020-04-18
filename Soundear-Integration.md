@@ -4,10 +4,15 @@
 Our Raspberry Pi app needs to read the soundbuster output (2.5mm jack) on the Soundear 3 audio monitoring device and send that data to the React Dashboard app as as response to an API call from the Dashboard App.
 
 ### Overview
-The Soundbuster output is normally high (digital 5V). When an alarm is sounded, the Soundbuster output turns low (digital OV). The Soundbuster output on the Soundear 3 can be simulated with an [Arduino Uno running our Soundear Simulator](https://github.com/Open-Ventilator-Remote-Monitoring/soundear-simulator-arduino). 
+The Soundbuster output is normally high (digital 5V). When an alarm is sounded, the Soundbuster output turns low (digital OV). The Soundbuster output on the Soundear 3 can be simulated with an [Arduino Uno running our Soundear Simulator](https://github.com/Open-Ventilator-Remote-Monitoring/soundear-simulator-arduino).
 
 ### Warning
 Do not connect the 5V soundbuster/arduino output directly to a raspberry pi! Doing so can damage your pi! The raspberry pi accepcts 3.3v digital input only, so you will need to convert the 5V soundebuster/arduino digital output to 3.3V raspberry pi digital input.
+
+### Materials list
+* Raspberry Pi
+* 2.2k and 3.3k resistors (if using voltage divider option)
+* 2.5mm male headphone plug
 
 ### Options for Converting 5V Soundbuster/Arduino Output to 3.3V Raspberry Pi Input
 #### Use a simple voltage divider circuit as shown below. 
