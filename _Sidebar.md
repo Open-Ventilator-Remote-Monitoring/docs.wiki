@@ -24,6 +24,7 @@
 * [API: RPi](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/API:--Raspberry-Pi)
 * [API JSON Schema](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/API-JSON-Schema)
 * [RPi SD Card Image Generator](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Raspberry-Pi-SD-Card-Image-Generator-Script)
+* [Soundear Integration](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Soundear-Integration)
 
 #### Arduino Team
 * [Serial API: Arduino](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Serial-API:-Arduino)
