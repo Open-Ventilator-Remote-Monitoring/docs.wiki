@@ -23,6 +23,7 @@ These haven't been tested but should work. Test thoroughly prior to using:
 
 ### Schematic
 ![](https://docs.google.com/drawings/d/e/2PACX-1vQije20yQGw0t3uWS0UM5gQNWn9cNk6MRYR6bJvRvjUgDiohbpgo2_ln_xNOlFhzSh4_MJJBp79Q3y_/pub?w=960&h=720)
+For reference: [Raspberry Pi GPIO Pinout](https://www.raspberrypi.org/documentation/usage/gpio/)
 
 ### Sample Python Program
 
