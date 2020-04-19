@@ -90,7 +90,7 @@ Unless otherwise stated, the Rapberry Pi's API expects request bodies and issues
 ### Cross-origin Requests
 The flask server on the raspberry pi is configured to allow CORS requests from the main javascript application
 
-### Ventilator Status
+### Ventilator Status - Obsolete **DELETE**
 API Call from web browser app to Raspberry Pi:
 ```
 GET /api/ventilator HTTP/1.1
