@@ -1,6 +1,8 @@
 The Raspberry Pi runs a Python Flask Server which serves as an API endpoint (e.g. ventilator-1.local/api). This API endpoint is called by the Web Browser Javascript application.
 
 ### API
+* All requests done over HTTPS
+* All requests require API Key
 
 #### GET request to Raspberry Pi (connected to soundear):
 ```
