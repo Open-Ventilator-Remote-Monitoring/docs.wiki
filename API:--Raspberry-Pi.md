@@ -80,7 +80,7 @@ If the Ventilator record in the back-end database has an "api-key" field that is
 
 Example:  
 ```
-GET /api/ventilator HTTP/1.1
+GET /api/v1/status HTTP/1.1
 Host: ventilator-1.local
 Authorization: OpenVentApiKeyV1 api_key_goes_here
 ``` 
@@ -92,30 +92,3 @@ Unless otherwise stated, the Rapberry Pi's API expects request bodies and issues
 ### Cross-origin Requests
 The flask server on the raspberry pi is configured to allow CORS requests from the main javascript application
 
-### Ventilator Status - Obsolete **DELETE**
-API Call from web browser app to Raspberry Pi:
-```
-GET /api/ventilator HTTP/1.1
-Host: ventilator-1.local
-Authorization: OpenVentApiKeyV1 api_key_goes_here
-``` 
-
-Response from Raspberry Pi to web browser app:
-```
-HTTP/1.1 200 OK
-Content-Type: application/json
-{
-  "ventilator": [
-    {
-      "ieRatio": "1:1", 
-      "peakInspiratoryPressure": "79", 
-      "peep": "8", 
-      "respiratoryRate": "16", 
-      "tidalVolume": "635"
-    }
-  ]
-}
-```
-
-### Secure Socket Layer (SSL)
-TODO: Implement security certificates on the Raspberry Pi's
