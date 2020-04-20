@@ -8,7 +8,7 @@ The goal of this project is provide a remote monitoring system for low-cost emer
 ### Timeline
 | Target Date | Milestone |
 | ----- | ----- |
-| Mon, 20-Apr-2020 | Bare Bones MVP To Begin Testing in Lab |
+| Weds, 22-Apr-2020 | Begin Testing MVP in Lab |
 
 ### Pro's & Cons of this Project
 #### Benefits
@@ -16,7 +16,7 @@ The goal of this project is provide a remote monitoring system for low-cost emer
 - Lightweight - uses minimum compute resources (data is not sent to cloud)
 - Minimum hardware requirements for desktop computer and cloud server
 - Cloud based architecture means updates can continuously rolled out
-- Required hardware (Raspberry Pi) is low cost ($5-60), locally sourceable, and available in high volumes
+- Required hardware (Raspberry Pi) is low cost ($5-55), locally source-able, and available in high volumes
 
 #### Drawbacks
 - Does not use medical grade hardware / software
