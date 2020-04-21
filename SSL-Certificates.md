@@ -7,18 +7,19 @@ Currently this process is manual. **TODO:** automate this process in the Raspber
 
 Note: This guide has been adapted from [Daksh Shah's Guide](https://www.freecodecamp.org/news/how-to-get-https-working-on-your-local-development-environment-in-5-minutes-7af615770eec/) and [Miguel Grinberg's Guide](https://blog.miguelgrinberg.com/post/running-your-flask-application-over-https). Big shout-out to them both.
 
-### Generate a Root Key (rootCA.key)
+### Generate a Root Key (rootCA.key) - private key
+Note: this is your private key - you need to protect this
 1. `openssl genrsa -des3 -out rootCA.key 2048`
 2. You will be asked for a password - you will use this password each time you create a new certificate in the future.
 
-### Generate a Root SSL Certificate (rootCA.pem)
+### Generate a Root SSL Certificate (rootCA.pem) - public key
 1. `openssl req -x509 -new -nodes -key rootCA.key -sha256 -days 1024 -out rootCA.pem`
 2. When prompted, enter your Country, State, City, Organization & Unit. For the Common Name, enter `Ventilator Monitor Local Certificate`
 
 ### Trust the Root Certificate
 Perform this step on the computer that will run the web browser (React) app. After you instruct your operating system to trust the root certificate, a web browser running on that OS will automatically trust all raspberry pi certificates which have been signed by that root certificate. These instructions are listed for a mac:
 1. In Finder, open `Applications > Utilities > Keychain Access`
-2. `File > Import` and select the rootCA.pem root certificate
+2. `File > Import` and select the `rootCA.pem` root certificate
 3. Click the `Certificates` menu
 4. Select the root certificate you just uploaded, i.e. `Ventilator Monitor Local Certificate`
 5. Select the `Trust` Menu
