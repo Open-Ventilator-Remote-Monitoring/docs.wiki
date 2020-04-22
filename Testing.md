@@ -6,6 +6,6 @@ This page documents the testing procedures to be performed in the lab
 | Test | Procedure | Pass/Fail Criteria |
 | ---- | ---- | ---- |
 | Network Connection | Unplug ethernet cable | Verify the dashboard indicates a network error |
-|  |  |  |
+| Soundear Connection | Unplug the 2.5mm cable from the soundear | Verify the dashboard indicates and audio alarm |
 |  |  |  |
 |  |  |  |
