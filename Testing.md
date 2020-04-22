@@ -2,12 +2,12 @@
 This page documents the testing procedures to be performed in the lab. This is a work in progress, so please feel free to add content & update the format if necessary
 
 ### Functional Tests
-| Test | Procedure | Pass/Fail Criteria |
-| ---- | ---- | ---- |
-| Network Connection | Unplug ethernet cable | Verify the dashboard indicates a network error |
-| Soundear Connection | Unplug the 2.5mm cable from the soundear | Verify the dashboard indicates and audio alarm|
-| Soundear Alarm | Trigger an audio alarm on the soundear | Verify the dashboard indicates and audio alarm |
-|  |  |  |
+| Test | Procedure | Pass/Fail Criteria | Results: 4/22/20 |
+| ---- | ---- | ---- | ---- |
+| Network Connection | Unplug ethernet cable | Verify the dashboard indicates a network error | PASS (Network Error displayed)|
+| Soundear Connection | Unplug the 2.5mm cable from the soundear | Verify the dashboard indicates and audio alarm| PASS (Audio alarm displayed) |
+| Soundear Alarm | Trigger an audio alarm on the soundear | Verify the dashboard indicates and audio alarm | |
+|  |  |  | |
 
 ### Technical Tests
 | Test | Procedure | Pass/Fail Criteria |
