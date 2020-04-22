@@ -21,6 +21,5 @@ This page documents the testing procedures to be performed in the lab. This is a
 | Test | Procedure | Pass/Fail Criteria |
 | ---- | ---- | ---- |
 | Heroku SSL | Try to access the non-secure site, e.g. http://www.ventilatormonitor.com | Verify that requests to the **http** site are redirected to the **https** site and that access to the unsecured http site is not allowed |
-| Pi security certificate | Try to access the pi via http (not https) non-SSL |  |
 | Pi API Key | Enter the incorrect api key for a pi into www.ventilatormonitor.com and try to access the pi | Verify that the pi does not accept a web request with an invalid api key |
 |  |  |  |
