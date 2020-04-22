@@ -5,7 +5,7 @@ This page documents the testing procedures to be performed in the lab. This is a
 | Test | Procedure | Pass/Fail Criteria | Results: 4/22/20 |
 | ---- | ---- | ---- | ---- |
 | Network Connection | Unplug ethernet cable | Verify the dashboard indicates a network error | PASS (Network Error displayed)|
-| Soundear Connection | Unplug the 2.5mm cable from the soundear | Verify the dashboard indicates and audio alarm| PASS (Audio alarm displayed) |
+| Soundear Connection | Unplug the 2.5mm cable from the soundear | Verify the dashboard indicates and audio alarm| PASS (Audio alarm displayed) Note: SoundEar display normal |
 | Soundear Alarm | Trigger an audio alarm on the soundear | Verify the dashboard indicates and audio alarm | |
 |  |  |  | |
 
