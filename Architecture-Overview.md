@@ -12,6 +12,6 @@
 | Raspberry Pi <-> Arduino | Serial |
 
 ### MVP Architecture
-![](https://docs.google.com/drawings/d/e/2PACX-1vSQ21mqhgCu-EVvKzug0rxqUnNBenCfdud_fF4higiQOlfnWk2Y4_OS2YQ0iJeB11u33TG9t5s-R7Z1/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/e/2PACX-1vTt3TrvPFuiYLBcf_J5vSKsRIO9JvXXbBNRcyVZeCBIyCx3j2QEjqTJrVQbIRr5dGhcOq4DRlLSilbw/pub?w=960&h=720)
 
 See [Deployment Options](https://github.com/Open-Ventilator-Remote-Monitoring/docs/wiki/Deployment-Options) additional deployment options.
