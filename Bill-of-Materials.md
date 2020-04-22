@@ -13,6 +13,6 @@ Note: all quantities are listed per soundear monitor
 | microSD Card | 1 | Sandisk Ultra Plus 32GB | SD Card for Raspberry Pi |
 | Cloud Software Source | 1 |  | [Rails/React Github Repo](https://github.com/Open-Ventilator-Remote-Monitoring/ventilator-remote-monitoring) |
 | Raspberry Pi Source | 1 |  | [Raspberry Pi Github Repo](https://github.com/Open-Ventilator-Remote-Monitoring/remote-ventilator-monitor-pi) |
-|  |  |  |  |
-|  |  |  |  |
+| Raspberry Pi Enclosure | 1 |  |  |
+| Raspberry Pi Power Supply | 1 |  |  |
 |  |  |  |  |
