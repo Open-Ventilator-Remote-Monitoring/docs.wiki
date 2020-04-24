@@ -27,5 +27,5 @@ This page documents the testing procedures to be performed in the lab. This is a
 ### Improvement Areas from Lab Testing 4/22/2020
 | Test Result | Root Cause | Fix |
 | ---- | ---- | ---- |
-| Raspberry Pi did not signal alarm when either ground or GPIO 4 wires were removed | Raspberry Pi internal pull-up resistor was pulling input to high | Disabled RPi internal pullup resistor and updated code |
+| Raspberry Pi did not signal alarm when either ground or GPIO 4 wires were removed | Raspberry Pi internal pull-up resistor was pulling input to high | Disabled RPi internal pullup resistor and updated code `commit 4e42398` |
 | Security certificates missing after software update - folder moved in code update | No good update / automated testing process to deploy new code | Working to develop a code updating and automated testing process |
