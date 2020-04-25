@@ -17,7 +17,7 @@ Note: this is your private key - you need to protect this
 2. When prompted, enter your Country, State, City, Organization & Unit. For the Common Name, enter `Ventilator Monitor Local Certificate`
 
 ### Trust the Root Certificate
-Perform this step on the computer that will run the web browser (React) app. After you instruct your operating system to trust the root certificate, a web browser running on that OS will automatically trust all raspberry pi certificates which have been signed by that root certificate. These instructions are listed for a mac:
+Perform this step on the computer that will run the web browser (React) app. After you instruct your operating system to trust the root certificate, a web browser running on that OS will automatically trust all raspberry pi certificates which have been signed by that root certificate. These instructions are listed for a mac (view [raspbian instructions instead](https://raspberrypi.stackexchange.com/questions/76419/entrusted-certificates-installation)):
 1. In Finder, open `Applications > Utilities > Keychain Access`
 2. `File > Import` and select the `rootCA.pem` root certificate
 3. Click the `Certificates` menu
