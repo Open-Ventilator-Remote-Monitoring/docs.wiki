@@ -1,7 +1,20 @@
-### Overview
-This page documents the testing procedures to be performed in the lab. This is a work in progress, so please feel free to add content & update the format if necessary
+### Clinical Review - scheduled for 1-May-2020
+Please add your questions for the clinicians here:
+| Question | Clinician Feedback |
+| ---- | ---- |
+| Do you prefer two columns for each ventilator or just one? |  |
+| Is the user interface simple enough? |  |
+| Should a mouse & keyboard be included at the dashboard station? |  |
+| Should users be given a choice on whether to turn off ventilator display for specific ventilators when there is no patient in the room? If so, who will turn on/off the individual ventilator display? |  |
+| How many beds should be shown on one dashboard? |  |
+| Which beds should be shown on one dashboard (e.g. Floor, or Unit?) |  |
+| Should ventilators with alarms float to the top of the list? Or should the ventilator position remain stationary? |  |
+| Should we use a **Row** or **Grid** layout? |  |
+| How big should the font size be? |  |
+|  |  |
 
-### Functional Tests
+
+### Functional Tests - performed on 4/22/2020
 | Test | Procedure | Pass/Fail Criteria | Results: 4/22/20 |
 | ---- | ---- | ---- | ---- |
 | Network Connection | Unplug ethernet cable | Verify the dashboard indicates a network error | PASS (Network Error displayed)|
