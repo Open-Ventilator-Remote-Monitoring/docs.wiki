@@ -10,11 +10,11 @@ This page documents the testing procedures to be performed in the lab. This is a
 |  |  |  | |
 
 ### Technical Tests
-| Test | Procedure | Pass/Fail Criteria |
-| ---- | ---- | ---- |
-| Soundear Output Signal | Check soundear voltage output with a multimeter | Soundear outputs 5V or 0V depending on alarm state |
-| Soundear Output Polarity | Check soundear output polarity with a multimeter | Soundear outputs correct polarity (TBD) |
-| Soundear-to-Pi Cable output voltage | Unplug the soundear cable from the pi. Measure the cable output voltage with a multimeter | Verify that the cable correctly outputs 3.3v to the pi input pins |
+| Test | Procedure | Pass/Fail Criteria | Results: 4/22/20 |
+| ---- | ---- | ---- | ---- |
+| Soundear Output Signal | Check soundear voltage output with a multimeter | Soundear outputs 5V or 0V depending on alarm state | MIXED: SoundEar outputs 4.3V when on. Outputs 0.0V when alarm triggered |
+| Soundear Output Polarity | Check soundear output polarity with a multimeter | Soundear outputs correct polarity (TBD) | PASSED |
+| Soundear-to-Pi Cable output voltage | Unplug the soundear cable from the pi. Measure the cable output voltage with a multimeter | Verify that the cable correctly outputs 3.3v to the pi input pins | MIXED: SoundEar outputs 2.67V when through the resistor setup when on. Outputs 0.0V when alarm triggered |
 |  |  |  |
 
 ### Security Tests
