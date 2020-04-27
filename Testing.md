@@ -2,15 +2,15 @@
 Please add your questions for the clinicians here:
 | Question | Clinician Feedback |
 | ---- | ---- |
-| Do you prefer two columns for each ventilator or just one? |  |
 | Is the user interface simple enough? |  |
 | Should a mouse & keyboard be included at the dashboard station? |  |
 | Should users be given a choice on whether to turn off ventilator display for specific ventilators when there is no patient in the room? If so, who will turn on/off the individual ventilator display? |  |
 | How many beds should be shown on one dashboard? |  |
-| Which beds should be shown on one dashboard (e.g. Floor, or Unit?) |  |
+| Which ventilators should be shown on one dashboard? (e.g. those for a Floor, or those in a Unit?) |  |
 | Should ventilators with alarms float to the top of the list? Or should the ventilator position remain stationary? |  |
 | Should we use a **Row** or **Grid** layout? |  |
-| How big should the font size be? |  |
+| For each individual ventilator panel - do you prefer two columns for each ventilator (i.e. name & alarm statues) or just one column (name only with alarm status indicated by background color? |  |
+| Is the font size large enough? |  |
 |  |  |
 
 
