@@ -1,5 +1,5 @@
 ### Goals
-The goal of this project is provide a remote monitoring system for low-cost emergency ventilators that is: Secure, Reliable, Low cost, Lightweight, Quick to deploy, Quickly Scalable, Easy to update, Interoperable with as many ventilators as possible.
+The goal of this project is provide a remote monitoring system for devices used during Covid-19 crisis. The sytems is design to be secure, reliable, low cost, lightweight, quick to deploy, quickly scalable, easy to update & maintain, and interoperable with as many devices as possible.
 
 ### Documentation
 * This wiki provides general documentation on requirements, specs, etc
