@@ -1,5 +1,5 @@
 ### Goals
-The goal of this project is provide a remote monitoring system for low-cost emergency ventilators that is: Secure, Low cost, Lightweight, Quick to deploy, Quickly Scalable, Easy to update, Interoperable with as many ventilators as possible.
+The goal of this project is provide a remote monitoring system for low-cost emergency ventilators that is: Secure, Reliable, Low cost, Lightweight, Quick to deploy, Quickly Scalable, Easy to update, Interoperable with as many ventilators as possible.
 
 ### Documentation
 * This wiki provides general documentation on requirements, specs, etc
@@ -9,7 +9,10 @@ The goal of this project is provide a remote monitoring system for low-cost emer
 | Target Date | Milestone | Result |
 | ----- | ----- | ---- |
 | Weds, 22-Apr-2020 | Begin Testing MVP in Lab | Good feedback from lab with a few improvements |
-| Week of 27-Apr-2020 | Gather clinician feedback and test in device integration lab |  |
+| 1-May-2020 | Gather clinician feedback and test in device integration lab |  |
+
+### Architecture Overview
+![](https://docs.google.com/drawings/d/e/2PACX-1vSQ21mqhgCu-EVvKzug0rxqUnNBenCfdud_fF4higiQOlfnWk2Y4_OS2YQ0iJeB11u33TG9t5s-R7Z1/pub?w=960&h=720)
 
 ### Pro's & Cons of this Project
 #### Benefits
