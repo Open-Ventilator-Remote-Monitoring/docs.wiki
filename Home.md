@@ -9,7 +9,7 @@ The goal of this project is provide a remote monitoring system for devices used 
 | Target Date | Milestone | Result |
 | ----- | ----- | ---- |
 | Weds, 22-Apr-2020 | Begin Testing MVP in Lab | Good feedback from lab with a few improvements |
-| 1-May-2020 | Gather clinician feedback and test in device integration lab |  |
+| 8-May-2020 | Gather clinician feedback |  |
 
 ### Architecture Overview
 ![](https://docs.google.com/drawings/d/e/2PACX-1vSQ21mqhgCu-EVvKzug0rxqUnNBenCfdud_fF4higiQOlfnWk2Y4_OS2YQ0iJeB11u33TG9t5s-R7Z1/pub?w=960&h=720)
